@@ -7,7 +7,7 @@ Signed download bundles for **Vibrai**, the AI music-production tool for Ableton
 - **Latest release:** https://github.com/cssllcio/vibrai-releases/releases/latest
 
 This repository hosts only the **release binaries** (the source tree is private).
-Each release attaches signed macOS (`.pkg`), Windows (`-Setup.exe`), Claude Desktop
+Each release attaches signed macOS (`.pkg`), Claude Desktop
 (`.mcpb`), and raw CLI bundles, plus `SHA256SUMS` for verification.
 
 ## Report a problem

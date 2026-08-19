@@ -1,5 +1,9 @@
 # Vibrai — Releases
 
+> **Downloads have moved to https://vibrai.com/download.** This repository is
+> Vibrai's public issue tracker; releases here stop at the last GitHub-published
+> version.
+
 Signed download bundles for **Vibrai**, the AI music-production tool for Ableton Live.
 
 - **Docs & install guide:** https://docs.vibrai.com
